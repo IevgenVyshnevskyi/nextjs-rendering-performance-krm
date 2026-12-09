@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@import "keen-slider/keen-slider.min.css";
+
+/* Tailwind v4 only scans ./src by default (see content in tailwind.config.js,
+   which isn't even loaded without @config) — HeroUI generates its utility
+   classes (e.g. text-foreground/50) at runtime from its own package, so
+   without this they're never compiled and silently do nothing */
+@source "../../node_modules/@heroui/theme/dist/**/*.js";
+
+/* Tailwind v4: enable the class strategy for dark: so it reacts to the
+   .dark class on <html> (controlled by next-themes) instead of only the system theme */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+.light {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+.dark {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  color-scheme: light dark;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+@keyframes shake {
+  0% { transform: rotate(0deg); }
+  20% { transform: rotate(-15deg); }
+  40% { transform: rotate(15deg); }
+  60% { transform: rotate(-10deg); }
+  80% { transform: rotate(10deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.animate-shake {
+  animation: shake 0.6s ease-in-out;
+}
+
+/* Custom scrollbar matching the site's purple accent, instead of the OS's
+   native light/dark scrollbar that color-scheme would otherwise draw */
+html {
+  scrollbar-color: #7e22ce transparent;
+  scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #7e22ce;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #6b21a8;
+}
+
+/* Halo behind text that sits directly on the parallax background (no solid
+   card behind it) so it stays legible regardless of what's underneath at
+   that point. Glows toward the theme's own --background rather than a fixed
+   tint, so it auto-adapts between light/dark without extra dark: variants.
+   text-shadow is inherited, so applying this once on a content wrapper
+   covers every heading/paragraph inside it. */
+.text-legible {
+  text-shadow:
+    0 0 6px var(--background),
+    0 0 12px var(--background),
+    0 1px 3px var(--background);
+}

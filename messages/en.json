@@ -1,0 +1,269 @@
+{
+  "Breadcrumbs": {
+    "home": "Home",
+    "ua": "Ukraine",
+    "en": "English",
+    "company": "Company",
+    "category": "Categories",
+    "marketplace": "Marketplace",
+    "features": "Features",
+    "login": "Login",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "mechanisms": "Mechanisms",
+    "hooks": "Latches",
+    "curtains": "Hinges",
+    "corners": "Corners",
+    "lab": "Performance Lab",
+    "ssg": "SSG",
+    "isr": "ISR",
+    "ssr": "SSR",
+    "rsc-stream": "RSC Streaming",
+    "csr": "CSR"
+  },
+  "Header": {
+    "product": "Product",
+    "title": "Your Company",
+    "features": "Features",
+    "marketplace": "Marketplace",
+    "company": "Company",
+    "contacts": "Contacts"
+  },
+  "HomePage": {
+    "title": "Categories",
+    "button-title": "View",
+    "categories": {
+      "mechanisms": "Mechanisms",
+      "hooks": "Latches",
+      "curtains": "Hinges",
+      "corners": "Corners"
+    }
+  },
+  "CategoryPage": {
+    "view": "View",
+    "notFound": "Category not found",
+    "backToCatalog": "Return to catalog",
+    "categories": {
+      "mechanisms": "Mechanisms",
+      "hooks": "Latches",
+      "curtains": "Hinges",
+      "corners": "Corners"
+    },
+    "products": {
+      "Механізм Юніор з ребром": "Junior Mechanism with Rib",
+      "Механізм Юніор": "Junior Mechanism",
+      "Зачіп великий": "Large Latch",
+      "Зачіп середній": "Medium Latch",
+      "Зачіп слайдер Н-16": "Latch Slider H-16",
+      "Зачіп слайдер Н-10": "Latch Slider H-10",
+      "Завіса велика 190": "Large Hinge 190",
+      "Завіса мала": "Small Hinge",
+      "Куток 106 оцинкований": "Galvanized Corner 106",
+      "Механізм Блюз": "Blues Mechanism",
+      "Механізм ліжковий гідравлічний": "Hydraulic Bed Mechanism",
+      "Механізм Алігатор": "Alligator Mechanism",
+      "Механізм Євро-Книжка": "Euro-Book Mechanism"
+    },
+    "prices": {
+      "Механізм Юніор з ребром": "40.00 UAH/pc.",
+      "Механізм Юніор": "38.00 UAH/pc.",
+      "Зачіп великий": "4.90 UAH/pc.",
+      "Зачіп середній": "4.50 UAH/pc.",
+      "Зачіп слайдер Н-16": "9.20 UAH/pc.",
+      "Зачіп слайдер Н-10": "8.80 UAH/pc.",
+      "Завіса велика 190": "24.00 UAH/pc.",
+      "Завіса мала": "8.50 UAH/pc.",
+      "Куток 106 оцинкований": "2.50 UAH/pc.",
+      "Механізм Блюз": "65.00 UAH/pc.",
+      "Механізм ліжковий гідравлічний": "78.00 UAH/pc.",
+      "Механізм Алігатор": "59.00 UAH/pc.",
+      "Механізм Євро-Книжка": "72.00 UAH/pc."
+    }
+  },
+  "ProductPage": {
+    "productNotFound": "Product not found",
+    "backToCatalog": "Return to catalog",
+    "thickness": "Thickness",
+    "size": "Size",
+    "type": "Type",
+    "description": "Description",
+    "products": {
+      "Механізм Юніор з ребром": "Junior Mechanism with Rib",
+      "Механізм Юніор": "Junior Mechanism",
+      "Зачіп великий": "Large Latch",
+      "Зачіп середній": "Medium Latch",
+      "Зачіп слайдер Н-16": "Latch Slider H-16",
+      "Зачіп слайдер Н-10": "Latch Slider H-10",
+      "Завіса велика 190": "Large Hinge 190",
+      "Завіса мала": "Small Hinge",
+      "Куток 106 оцинкований": "Galvanized Corner 106",
+      "Механізм Блюз": "Blues Mechanism",
+      "Механізм ліжковий гідравлічний": "Hydraulic Bed Mechanism",
+      "Механізм Алігатор": "Alligator Mechanism",
+      "Механізм Євро-Книжка": "Euro-Book Mechanism"
+    },
+    "prices": {
+      "Механізм Юніор з ребром": "40.00 UAH/pc.",
+      "Механізм Юніор": "38.00 UAH/pc.",
+      "Зачіп великий": "4.90 UAH/pc.",
+      "Зачіп середній": "4.50 UAH/pc.",
+      "Зачіп слайдер Н-16": "9.20 UAH/pc.",
+      "Зачіп слайдер Н-10": "8.80 UAH/pc.",
+      "Завіса велика 190": "24.00 UAH/pc.",
+      "Завіса мала": "8.50 UAH/pc.",
+      "Куток 106 оцинкований": "2.50 UAH/pc.",
+      "Механізм Блюз": "65.00 UAH/pc.",
+      "Механізм ліжковий гідравлічний": "78.00 UAH/pc.",
+      "Механізм Алігатор": "59.00 UAH/pc.",
+      "Механізм Євро-Книжка": "72.00 UAH/pc."
+    },
+    "types": {
+      "Механізм Юніор з ребром": "With stiffening rib",
+      "Механізм Юніор": "Without stiffening rib",
+      "Зачіп великий": "",
+      "Зачіп середній": "",
+      "Зачіп слайдер Н-16": "Slider H-16",
+      "Зачіп слайдер Н-10": "Slider H-10",
+      "Завіса велика 190": "",
+      "Завіса мала": "",
+      "Куток 106 оцинкований": "",
+      "Механізм Блюз": "Springy",
+      "Механізм ліжковий гідравлічний": "Hydraulic",
+      "Механізм Алігатор": "",
+      "Механізм Євро-Книжка": ""
+    },
+    "descriptions": {
+      "Механізм Юніор з ребром": "Reinforced version of the Junior mechanism with a stiffening rib. For heavier structures.",
+      "Механізм Юніор": "Furniture lifting mechanism without stiffener. Suitable for medium loads.",
+      "Зачіп великий": "Reinforced latch for large furniture elements. Made of galvanized steel. Thickness: 1.5 mm.",
+      "Зачіп середній": "Designed for fixing furniture elements. Material: galvanized steel. Thickness: 1.5 mm.",
+      "Зачіп слайдер Н-16": "Slider-type latch for furniture guides. Height: 16 mm.",
+      "Зачіп слайдер Н-10": "Compact latch for rails. Height: 10 mm.",
+      "Завіса велика 190": "Metal furniture hinge for complex structures. Size: 180×40×2.5 mm. Material: steel.",
+      "Завіса мала": "Compact furniture hinge for precise opening. Size: 90×40×1.8 mm. Material: steel.",
+      "Куток 106 оцинкований": "Furniture connecting corner 106. Material: galvanized steel. Size: 33×34×1.5 mm.",
+      "Механізм Блюз": "Spring mechanism for upholstered furniture. Used in folding sofas.",
+      "Механізм ліжковий гідравлічний": "Hydraulic lifting mechanism for beds. Convenient for daily use.",
+      "Механізм Алігатор": "White furniture transformation mechanism. Suitable for compact designs. Color: white.",
+      "Механізм Євро-Книжка": "Mechanism for transforming sofas into a 'bed' position. Color: white."
+    }
+  },
+  "Footer": {
+    "aboutUsTitle": "About Us",
+    "aboutUsText": "Example Company is dedicated to providing high-quality fittings for furniture, with an emphasis on durability, reliability and functionality. Our products are a solid foundation for creating comfortable and durable beds and sofas that serve you for years.",
+    "quickLinksTitle": "Quick Links",
+    "home": "Home",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use",
+    "contactTitle": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "copyright": "All rights reserved."
+  },
+  "FloatingContactButton": {
+    "contactButtonLabel": "Contact Button"
+  },
+  "FeaturesPage": {
+    "title": "Our Services",
+    "intro": "FurnitPro supplies furniture hardware to manufacturers and workshops across Ukraine — from single mechanisms to batches for serial production.",
+    "items": {
+      "range": "Wide range: lifting mechanisms, hinges, latches, and connecting corners for various furniture types.",
+      "quality": "Galvanized steel and tested materials — hardware built to withstand daily use for years.",
+      "wholesale": "Retail and wholesale supply — for a single project or ongoing production.",
+      "consulting": "Guidance on choosing the right hardware for a specific furniture design."
+    },
+    "categoriesTitle": "Hardware Categories",
+    "categories": {
+      "mechanisms": "Lifting mechanisms for daybeds and sofa-beds — from compact models like Junior to reinforced versions for heavier structures.",
+      "hooks": "Latches for fixing furniture frame elements — galvanized steel in various thicknesses for different loads.",
+      "curtains": "Hinges for precise, long-lasting opening of furniture doors and lids.",
+      "corners": "Connecting corners for frame assembly — fast, reliable installation."
+    },
+    "orderTitle": "How to Order",
+    "orderSteps": {
+      "step1": "Pick a category in the catalog and browse the available options.",
+      "step2": "Contact us by phone, email, or messenger — details are on the site.",
+      "step3": "Get confirmation of price, quantity, and delivery timeline."
+    }
+  },
+  "CompanyPage": {
+    "title": "About the Company",
+    "intro": "FurnitPro is a furniture hardware supplier working directly with manufacturers, without unnecessary middlemen.",
+    "approachTitle": "Our Approach",
+    "approach": "We focus on the durability and reliability of every mechanism, hinge, and corner — because hardware quality directly affects how long furniture lasts.",
+    "values": {
+      "quality": "Quality control at every stage — from material to packaging.",
+      "reliability": "Consistent stock availability for production planning.",
+      "partnership": "Flexible cooperation terms for workshops and production lines of any scale."
+    },
+    "processTitle": "How We Work",
+    "process": {
+      "step1Title": "Consultation",
+      "step1": "Tell us what furniture you need hardware for — we help you pick the right mechanisms, hinges, or corners.",
+      "step2Title": "Confirmation",
+      "step2": "We agree on quantity, price, and delivery timeline using the contact details on the site.",
+      "step3Title": "Delivery",
+      "step3": "We hand off the order retail or as a wholesale batch — whichever fits your needs.",
+      "step4Title": "Support",
+      "step4": "We stay in touch for repeat orders and follow-up consultations."
+    },
+    "audienceTitle": "Who We Work With",
+    "audience": "Our clients are furniture manufacturers, joinery workshops, and independent craftsmen who need reliable hardware for serial or one-off furniture production."
+  },
+  "MarketplacePage": {
+    "title": "Marketplace",
+    "badge": "Coming soon",
+    "intro": "We're developing a dedicated platform for bulk furniture hardware orders — a more convenient option for manufacturers who work with us regularly.",
+    "items": {
+      "catalog": "Extended catalog with filters by type, size, and material.",
+      "bulk": "Bulk ordering and purchase history.",
+      "tracking": "Real-time order status tracking."
+    },
+    "whyTitle": "Why a Dedicated Platform",
+    "why": "Right now, orders are arranged directly through the contacts on the site. The marketplace will let wholesale clients place orders themselves, see purchase history, and track delivery status without manually coordinating every item.",
+    "notifyTitle": "Want to Be the First to Know",
+    "notify": "Reach out using the contacts on the site, and we'll let you know when the platform launches."
+  },
+  "LoginPage": {
+    "title": "Login",
+    "intro": "A personal account for FurnitPro regular clients is currently in development.",
+    "benefitsTitle": "What Will Be Available",
+    "benefits": {
+      "history": "Order history for quick reordering.",
+      "pricing": "Personalized terms for wholesale clients.",
+      "reorder": "Placing a new order without re-entering your contact details."
+    },
+    "contact": "The account is still in development — reach out to us directly using the contacts on the site."
+  },
+  "PrivacyPage": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: September 2026",
+    "intro": "FurnitPro respects the privacy of website visitors. This page explains how we handle data while you use the site.",
+    "sections": {
+      "collectionTitle": "What Data We Collect",
+      "collection": "Our site has no contact form or account system — it does not collect, receive, or store any personal data (name, phone number, email) on the server. The contact buttons (call, messenger, email) open your own phone or app — your message is sent directly from your device, without passing through our server.",
+      "useTitle": "How We Use Your Data",
+      "use": "Since the site doesn't store any personal data, there is nothing for us to process on our end. A call, a messenger conversation, or an email happens directly between you and us through your own app — its content stays there, not on our server.",
+      "cookiesTitle": "Cookies",
+      "cookies": "The site does not use cookies to collect personal data or for analytics. Browser local storage (localStorage) is used only to remember your chosen theme (light/dark) — this data never leaves your device.",
+      "rightsTitle": "Your Rights",
+      "rights": "Since we don't store your personal data on our server, requests to view, correct, or delete such data don't apply. If you have any privacy questions, please email us at the address below."
+    },
+    "contact": "For privacy questions, contact: "
+  },
+  "TermsPage": {
+    "title": "Terms of Use",
+    "updated": "Last updated: 2026",
+    "intro": "By using this website, you agree to the terms below.",
+    "sections": {
+      "contentTitle": "Informational Nature of the Catalog",
+      "content": "The catalog, images, and prices on this site are for informational purposes. Product availability and final price are confirmed when you contact us using the details provided on the site.",
+      "ipTitle": "Content Rights",
+      "ip": "The text, images, and materials on this site belong to FurnitPro. Copying or using them without written consent is not permitted.",
+      "liabilityTitle": "Liability",
+      "liability": "We make an effort to keep the information on this site accurate and up to date, but we do not guarantee it is entirely free of technical errors or inaccuracies.",
+      "lawTitle": "Governing Law",
+      "law": "These terms are governed by the laws of Ukraine."
+    }
+  }
+}
