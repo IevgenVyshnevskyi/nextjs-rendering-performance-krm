@@ -39,6 +39,11 @@ npm start            # виробничий режим
 npm run analyze      # звіт @next/bundle-analyzer
 ```
 
+> **Розмір JavaScript-бандла.** Значення First Load JS у пояснювальній записці (127 kB для обох конфігурацій; розмір маршруту
+> 3,99 kB для ISR + RSC і 4,10 kB для CSR) отримано збіркою без Turbopack (`npx next build`, так само збирає `npm run analyze`).
+> Скрипт `npm run build` виконує `next build --turbopack` і дає інші розміри (близько 292 kB First Load JS на сторінку),
+> тому для відтворення цих значень слід використовувати `npx next build`.
+
 ## Тести
 
 ```bash
